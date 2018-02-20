@@ -50,6 +50,8 @@ end
 
 ```ruby
 Trestle.resource(:movies) do
+  adapter.extend Trestle::Search::ChewyAdapter
+
   search do |query|
     MoviesIndex
       .query(query ? { prefix: { _all: query } } : nil)
