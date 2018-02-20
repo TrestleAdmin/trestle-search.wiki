@@ -2,7 +2,7 @@
 
 ```ruby
 class Movie < ApplicationRecord
-  scope :between, ->(from, to) { where("year >= :from AND YEAR <= :to", from: from, to: to) }
+  scope :between, ->(from, to) { where("year >= :from AND year <= :to", from: from, to: to) }
 end
 ```
 
