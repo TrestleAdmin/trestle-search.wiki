@@ -50,7 +50,7 @@ end
 
 ```ruby
 Trestle.resource(:movies) do
-  adapter.extend Trestle::Search::ChewyAdapter
+  adapter.include Trestle::Search::ChewyAdapter
 
   search do |query|
     MoviesIndex
