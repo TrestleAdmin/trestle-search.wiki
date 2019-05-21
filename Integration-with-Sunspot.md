@@ -36,7 +36,7 @@ end
 
 ```ruby
 Trestle.resource(:sunspot, model: Movie) do
-  adapter.extend Trestle::Search::SunspotAdapter
+  adapter.include Trestle::Search::SunspotAdapter
 
   search do |query, params|
     Sunspot.new_search(model).build do
