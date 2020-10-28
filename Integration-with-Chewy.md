@@ -1,3 +1,5 @@
+For heavy-duty search functionality, you may wish to run an Elasticsearch instance and integrate using the [Chewy](https://github.com/toptal/chewy) gem.
+
 ## Model
 
 ```ruby
