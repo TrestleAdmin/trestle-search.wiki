@@ -1,3 +1,5 @@
+For heavy-duty search functionality, you may wish to run a Solr instance and integrate using the [Sunspot](https://github.com/sunspot/sunspot) gem.
+
 ## Model
 
 ```ruby
