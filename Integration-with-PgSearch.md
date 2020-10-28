@@ -1,3 +1,5 @@
+Using the [PgSearch](https://github.com/Casecommons/pg_search) gem, you can take advantage of PostgreSQL's full text search capabilities without running an additional search engine process.
+
 ## Model
 
 ```ruby
