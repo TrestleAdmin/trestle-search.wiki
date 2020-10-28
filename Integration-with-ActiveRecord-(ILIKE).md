@@ -1,3 +1,5 @@
+For the most basic search functionality, you can use PostgreSQL's built-in ILIKE function within a `where` clause. This type of search uses ActiveRecord only and does not require any additional gems.
+
 ## Model
 
 ```ruby
